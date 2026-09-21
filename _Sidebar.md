@@ -1,1 +1,1 @@
-- [Project vision](https://github.com/ylab-nsu/cdm16-llvm-neo/wiki/Vision)
+- [Project vision]()
